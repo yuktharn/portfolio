@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Yuktha R N</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <span class="logo">Yuktha R N</span>
+    <button id="menuBtn" type="button">Menu</button>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="certificates.html">Certificates</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button id="themeBtn" type="button">Dark mode</button>
+  </header>
+
+  <main>
+    <section>
+      <h1>Projects gallery</h1>
+      <!-- EDIT: these are sample projects. Replace them with work you have done. -->
+      <p>Sample projects. Choose a category to filter them.</p>
+      <div class="filters">
+        <button type="button" class="filter active" data-filter="all">All</button>
+        <button type="button" class="filter" data-filter="web">Web</button>
+        <button type="button" class="filter" data-filter="python">Python</button>
+        <button type="button" class="filter" data-filter="database">Database</button>
+      </div>
+      <div class="grid">
+        <article class="card project" data-category="web">
+          <img src="images/web.svg" alt="Web project">
+          <h3>Personal Portfolio</h3><p>This multi-page website with a theme switch.</p>
+        </article>
+        <article class="card project" data-category="web">
+          <img src="images/web.svg" alt="Web project">
+          <h3>Workshop Registration</h3><p>A form validated in the browser and processed with PHP.</p>
+        </article>
+        <article class="card project" data-category="python">
+          <img src="images/python.svg" alt="Python project">
+          <h3>Marks Calculator</h3><p>Sample: calculates totals and grades.</p>
+        </article>
+        <article class="card project" data-category="database">
+          <img src="images/database.svg" alt="Database project">
+          <h3>Library Records</h3><p>Sample: tables for books, members and issues.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; <span class="year"></span> Yuktha R N | USN 4GW24CS124</footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

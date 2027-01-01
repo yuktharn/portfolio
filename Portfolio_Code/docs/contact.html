@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Yuktha R N</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <span class="logo">Yuktha R N</span>
+    <button id="menuBtn" type="button">Menu</button>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="certificates.html">Certificates</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <button id="themeBtn" type="button">Dark mode</button>
+  </header>
+
+  <main>
+    <section>
+      <h1>Contact me</h1>
+      <form id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name">
+        <small class="error" id="nameError"></small>
+
+        <label for="email">Email</label>
+        <input type="email" id="email">
+        <small class="error" id="emailError"></small>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5"></textarea>
+        <small class="error" id="messageError"></small>
+
+        <button type="submit" class="btn">Check message</button>
+        <p id="formSuccess">Your details are valid. This demo form does not send the message.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>&copy; <span class="year"></span> Yuktha R N | USN 4GW24CS124</footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
